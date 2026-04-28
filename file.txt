@@ -1,1 +1,6 @@
+<<<<<<< HEAD
 Hello from main updated
+=======
+Hello from feature
+>>>>>>> feature
+This is a new feature added
